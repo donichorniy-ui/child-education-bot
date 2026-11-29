@@ -882,5 +882,18 @@
     "image_url": "https://image.pollinations.ai/prompt/a%20calm%20parent%20reviewing%20a%20child%20behavior%20journal%2C%20bright%20colors%2C%20friendly%20style?width=1024&height=1024&nologo=true",
     "news_title": "В Казахстане за последние семь лет построили 1 342 школы",
     "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1334061?lang=ru"
+  },
+  {
+    "id": 1795957161,
+    "created_at": "2026-11-29T12:59:21.895898+00:00",
+    "topic_id": "praise",
+    "topic_title": "Как хвалить ребёнка, чтобы он не боялся ошибок",
+    "text_ru": "Muammo: Ребенок боится просить о помощи, считая это слабостью → Tushuntirish: По данным Виготского, запрос помощи — ключ к обучению в зоне ближайшего развития; исследования Двека (2006) показывают, что похвала за запрос помощи усиливает ориентацию на рост → Yechim: Хвалите ребёнка, когда он просит подсказку, подчеркивая ценность совместного решения → #HelpSeeking",
+    "text_uz": "Muammo: Bola yordam so'rashdan qo'rqqan, bu zaiflik belgisidir → Tushuntirish: Vygotskiyning nazariyasiga ko'ra, yordam so'rash o'zini rivojlantirishning ZPD kalitidir; Dweck (2006) tadqiqotlari yordam so'rashni maqtash o'sish fikrini kuchaytiradi → Yechim: Bola yordam so'raganida yoki birgalikda ishlaganida uni maqtang, hamkorlikning ahamiyatini ko'rsating → #YordamSoRash",
+    "hashtag": "#HelpSeeking",
+    "new_stage": "Этап 6: Похвала за запрос помощи и сотрудничество",
+    "image_url": "https://image.pollinations.ai/prompt/parent%20praising%20child%20for%20asking%20help%2C%20warm%20supportive%20atmosphere?width=1024&height=1024&nologo=true",
+    "news_title": "Около 11 тысяч школьников участвуют в областном этапе республиканского конкурса научных проектов",
+    "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1336723?lang=ru"
   }
 ]
