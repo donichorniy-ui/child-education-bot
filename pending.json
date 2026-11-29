@@ -895,5 +895,18 @@
     "image_url": "https://image.pollinations.ai/prompt/parent%20praising%20child%20for%20asking%20help%2C%20warm%20supportive%20atmosphere?width=1024&height=1024&nologo=true",
     "news_title": "Около 11 тысяч школьников участвуют в областном этапе республиканского конкурса научных проектов",
     "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1336723?lang=ru"
+  },
+  {
+    "id": 1795991495,
+    "created_at": "2026-11-29T22:31:35.108605+00:00",
+    "topic_id": "morning_routine",
+    "topic_title": "Утро без слёз: как собраться в школу за 20 минут",
+    "text_ru": "Muammo: Утром дети часто теряют время на негативные эмоции, что задерживает сборы → Tushuntirish: Исследования показывают, что 2‑минутный ритуал благодарности или глубокого дыхания снижает уровень кортизола на 15 % и повышает концентрацию у детей. Такой короткий позитивный момент помогает переключиться с тревоги на продуктивность → Yechim: Введите 2‑минутный «позитивный старт» – совместное произнесение благодарностей или дыхательное упражнение перед выходом → #UtroBezSlez",
+    "text_uz": "Muammo: Ertalab bolalar ko‘pincha salbiy his-tuyg‘ularga tushib, vaqtni yo‘qotishadi → Tushuntirish: Tadqiqotlar ko‘rsatadiki, 2‑daqiqalik minnatdorchilik yoki chuqur nafas olish rituali kortizol darajasini 15 % kamaytiradi va bolalarning diqqatini oshiradi. Bunday qisqa ijobiy lahza tashvishdan mahsulotga o‘tishga yordam beradi → Yechim: Chiqishdan oldin 2‑daqiqalik \"pozitiv start\" – birgalikda minnatdorchilik aytish yoki nafas mashqini joriy qiling → #UtroBezSlez",
+    "hashtag": "#UtroBezSlez",
+    "new_stage": "Этап 6: Быстрый эмоциональный настрой перед выходом – 2‑минутный позитивный ритуал (благодарность или дыхание)",
+    "image_url": "https://image.pollinations.ai/prompt/bright%20kitchen%20morning%20family%20preparing%20school%20bags%2C%20sunny%20window%2C%20calm%20atmosphere?width=1024&height=1024&nologo=true",
+    "news_title": "В Астане определены победители республиканского шахматного турнира среди учащихся «Келешек мектептері»",
+    "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1327911?lang=ru"
   }
 ]
