@@ -908,5 +908,18 @@
     "image_url": "https://image.pollinations.ai/prompt/bright%20kitchen%20morning%20family%20preparing%20school%20bags%2C%20sunny%20window%2C%20calm%20atmosphere?width=1024&height=1024&nologo=true",
     "news_title": "В Астане определены победители республиканского шахматного турнира среди учащихся «Келешек мектептері»",
     "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1327911?lang=ru"
+  },
+  {
+    "id": 1796020731,
+    "created_at": "2026-11-30T06:38:51.430392+00:00",
+    "topic_id": "homework",
+    "topic_title": "Домашка без слёз: как помочь, не делая за ребёнка",
+    "text_ru": "Muammo: Ребенок часто застревает на сложных заданиях и теряет уверенность. → Tushuntirish: Исследования показали, что развитие метакогнитивных стратегий повышает успеваемость на 20% (APA, 2020). При этом дети, умеющие самостоятельно находить решения, реже обращаются за помощью. → Yechim: Вводим метод «проблемные карты» – визуальные подсказки, помогающие шаг за шагом решать задачу, и поощряем самостоятельные попытки. → #СамоРазвитие",
+    "text_uz": "Muammo: Bola murakkab topshiriqlarda qochib qoladi va yo'qotadi ishonchini. → Tushuntirish: Tadqiqotlar ko'rsatadiki, metakognitiv strategiyalarni rivojlantirish o'quv natijalarini 20% ga oshiradi (APA, 2020). Mustaqil yechim topa oladigan bolalar kamroq yordam sorashadi. → Yechim: 'Muammo kartalari' usulini joriy qilamiz – har bir qadamni ko'rsatadigan vizual yordam, mustaqil harakatlarni rag'batlantiramiz. → #MustaqilO'rganish",
+    "hashtag": "#СамоРазвитие",
+    "new_stage": "Этап 6: Развитие навыков самостоятельного решения проблем и критического мышления",
+    "image_url": "https://image.pollinations.ai/prompt/child%20solving%20puzzle%20with%20thought%20bubbles%2C%20bright%20colors%2C%20supportive%20home%20environment?width=1024&height=1024&nologo=true",
+    "news_title": "В Астане наградили победителей и призеров XIX Президентской олимпиады",
+    "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1329868?lang=ru"
   }
 ]
