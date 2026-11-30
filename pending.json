@@ -921,5 +921,18 @@
     "image_url": "https://image.pollinations.ai/prompt/child%20solving%20puzzle%20with%20thought%20bubbles%2C%20bright%20colors%2C%20supportive%20home%20environment?width=1024&height=1024&nologo=true",
     "news_title": "В Астане наградили победителей и призеров XIX Президентской олимпиады",
     "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1329868?lang=ru"
+  },
+  {
+    "id": 1796072031,
+    "created_at": "2026-11-30T20:53:51.740627+00:00",
+    "topic_id": "reading",
+    "topic_title": "Как привить любовь к чтению, если ребёнок не хочет",
+    "text_ru": "Muammo: Ребенок теряет интерес к чтению, если нет социального контекста. → Tushuntirish: Исследования показывают, что совместные обсуждения книг повышают мотивацию и понимание, особенно в группе сверстников (Harvard Study 2020). → Yechim: Записать ребёнка в детский книжный клуб или организовать домашние книжные встречи, где дети делятся впечатлениями. → #ЧтениеВместе",
+    "text_uz": "Muammo: Bola kitob o'qishga qiziqishini yo'qotadi, agar ijtimoiy kontekst bo'lmasa. → Tushuntirish: Tadqiqotlar ko'rsatadiki, bir guruhda kitob muhokamasi motivatsiyani oshiradi, ayniqsa tengdoshlar orasida (Harvard Study 2020). → Yechim: Bolani bolalar kitob klubiga yozdirish yoki uyda kitob uchrashuvlari o'tkazish, bolalar o'z fikrlarini bo'lishishlari uchun. → #KitobSevgi",
+    "hashtag": "#ЧтениеВместе",
+    "new_stage": "Этап 6: Книжные клубы и групповые обсуждения",
+    "image_url": "https://image.pollinations.ai/prompt/children%20reading%20together%20in%20cozy%20circle%2C%20colorful%20books%2C%20warm%20lighting?width=1024&height=1024&nologo=true",
+    "news_title": "Новый центр EducationUSA открылся в Ташкенте при фонде «Эл-юрт умиди»",
+    "news_url": "https://www.gazeta.uz/ru/2026/11/30/educationusa/"
   }
 ]
