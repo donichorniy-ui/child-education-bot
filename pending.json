@@ -934,5 +934,18 @@
     "image_url": "https://image.pollinations.ai/prompt/children%20reading%20together%20in%20cozy%20circle%2C%20colorful%20books%2C%20warm%20lighting?width=1024&height=1024&nologo=true",
     "news_title": "Новый центр EducationUSA открылся в Ташкенте при фонде «Эл-юрт умиди»",
     "news_url": "https://www.gazeta.uz/ru/2026/11/30/educationusa/"
+  },
+  {
+    "id": 1796136150,
+    "created_at": "2026-12-01T14:42:30.383736+00:00",
+    "topic_id": "food",
+    "topic_title": "Ребёнок мало ест: когда это проблема, а когда нет",
+    "text_ru": "Muammo: Ребёнок отказывается от еды без видимых медицинских причин → Tushuntirish: По данным WHO, формирование самостоятельных пищевых привычек в возрасте 6–12 лет снижает риск недоедания и ожирения; исследования показывают, что участие ребёнка в планировании питания повышает его аппетит и удовлетворённость → Yechim: Вовлекайте ребёнка в выбор и подготовку блюд, обучайте его основам здорового питания и самостоятельному определению порций. #zdorove",
+    "text_uz": "Muammo: Bola sog'liq bilan bog'liq alomatlarsiz ovqatni rad etadi → Tushuntirish: WHO ma'lumotiga ko'ra, 6-12 yoshda mustaqil ovqatlanish odatlarini rivojlantirish kamqonlik va semizlik xavfini kamaytiradi; tadqiqotlar shuni ko'rsatadiki, bola ovqat rejasini tuzishda ishtirok etganda ishtahasi va qoniqishi ortadi → Yechim: Bolani taom tanlash va tayyorlashga jalb qiling, sog'lom ovqatlanish asoslarini o'rgating, porsiyalarni o'zi belgilashni o'rgating. #salomatlik",
+    "hashtag": "#zdorove #salomatlik",
+    "new_stage": "Этап 6: Развитие самостоятельных навыков питания и долгосрочный мониторинг привычек",
+    "image_url": null,
+    "news_title": "Почти 100 тысяч детей в Казахстане ждут своей очереди в детсады",
+    "news_url": "https://ru.aulieatanews.kz/pochti-100-tysyach-detej-v-kazahstane-zhdut-svoej-ocheredi-v-detsady/"
   }
 ]
