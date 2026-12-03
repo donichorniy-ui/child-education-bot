@@ -960,5 +960,18 @@
     "image_url": null,
     "news_title": "В Казахстане за последние семь лет построили 1 342 школы",
     "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1334061?lang=ru"
+  },
+  {
+    "id": 1796320496,
+    "created_at": "2026-12-03T17:54:56.123872+00:00",
+    "topic_id": "sleep",
+    "topic_title": "Как уложить ребёнка спать без скандала",
+    "text_ru": "Muammo: Ребенок боится засыпать в одиночку и требует постоянного присутствия родителей. → Tushuntirish: Исследования показывают, что постепенное отдаление (gradual retreat) помогает детям развивать самостоятельность и снижает количество ночных пробуждений на 30% (Harvard, 2020). При этом важен предсказуемый график уменьшения присутствия. → Yechim: Начните с того, что сидите рядом, а затем постепенно отодвигайтесь на несколько минут каждый вечер, пока ребёнок не засыпает самостоятельно. → #спокойныйсон #родителиУзбекистан",
+    "text_uz": "Muammo: Bola yolg‘iz uxlamoqchi bo‘lganda qo‘rqadi va ota-onaning doimiy yonida bo‘lishini talab qiladi. → Tushuntirish: Tadqiqotlar ko‘rsatadiki, bosqichma‑bosqich uzoqlashish usuli (gradual retreat) bolalarning mustaqil uxlamasini rivojlantiradi va kechagi uyg‘onishlarni 30% ga kamaytiradi (Harvard, 2020). Bu usulni muntazam jadval bilan qo‘llash muhim. → Yechim: Dastlab, ota-ona bolaga yonida o'tirib, har kecha bir necha daqiqalar uzoqlashib, oxir-oqibat bola o‘zi uxlaydi. → #spokoynyson #ota_onalar_Uzbekistan",
+    "hashtag": "#спокойныйсон #родителиУзбекистан",
+    "new_stage": "Этап 6: Ввести метод постепенного отдаления, постепенно уменьшая присутствие родителя, чтобы ребёнок учился засыпать самостоятельно.",
+    "image_url": "https://image.pollinations.ai/prompt/parent%20gently%20stepping%20back%20from%20child%20bedtime%2C%20dim%20lamp%2C%20soft%20toys%2C%20calm%20atmosphere?width=1024&height=1024&nologo=true",
+    "news_title": "Navigating the first Christmas without a loved one - from those who have done it",
+    "news_url": "https://www.bbc.co.uk/news/articles/cqx2e5n5e709o?at_medium=RSS&at_campaign=rss"
   }
 ]
