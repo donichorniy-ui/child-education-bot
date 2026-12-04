@@ -986,5 +986,18 @@
     "image_url": "https://image.pollinations.ai/prompt/children%20planning%20a%20community%20project%20together%2C%20bright%20colors?width=1024&height=1024&nologo=true",
     "news_title": "В Астане 433 ученика сельских школ участвуют в финале республиканской олимпиады",
     "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1332530?lang=ru"
+  },
+  {
+    "id": 1796415917,
+    "created_at": "2026-12-04T20:25:17.785545+00:00",
+    "topic_id": "lying",
+    "topic_title": "Ребёнок врёт: почему и что делать",
+    "text_ru": "Muammo: Ребенок лжет в интернете, скрывая свои действия. → Tushuntirish: По данным Pew Research, 70% подростков используют соцсети, где ложь становится способом самозащиты; исследования показывают, что цифровая анонимность усиливает склонность к обману. → Yechim: Установите открытые правила онлайн‑поведения и совместно обсуждайте последствия лжи в сети. → #ЧестностьОнлайн",
+    "text_uz": "Muammo: Bola internetda yolg‘on gapiradi, harakatlarini yashiradi. → Tushuntirish: Pew Research ma'lumotlariga ko‘ra, 70% yoshlar ijtimoiy tarmoqlardan foydalangan, bu yerda yolg‘on o‘zini himoya qilish vositasi bo‘lishi mumkin; tadqiqotlar raqamli anonimlik yolg‘onlik ehtimolini oshiradi. → Yechim: Onlayn xulq-atvor bo‘yicha ochiq qoidalar qo‘ying va yolg‘onlik oqibatlarini birgalikda muhokama qiling. → #HonlikOnlayn",
+    "hashtag": "#ЧестностьОнлайн",
+    "new_stage": "Этап 6: Поддержка честности в цифровой среде / Bosqich 6: Raqamli muhitda halollikni qo‘llab-quvvatlash",
+    "image_url": "https://image.pollinations.ai/prompt/Parent%20and%20child%20discussing%20online%20honesty%20at%20home%2C%20bright%20warm%20atmosphere%2C%20modern%20Uzbek%20decor?width=1024&height=1024&nologo=true",
+    "news_title": "Реабилитация, образование и адаптация в обществе: в рамках «Народной стройки» в регионах построят 20 специальных школ",
+    "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1343249?lang=ru"
   }
 ]
