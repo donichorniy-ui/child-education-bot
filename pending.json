@@ -1038,5 +1038,18 @@
     "image_url": null,
     "news_title": "Шахматист Нодирбек Абдусатторов второй год подряд выиграл London Chess Classic",
     "news_url": "https://www.gazeta.uz/ru/2026/12/05/nodirbek-abdusattorov-chess/"
+  },
+  {
+    "id": 1796561780,
+    "created_at": "2026-12-06T12:56:20.154431+00:00",
+    "topic_id": "discipline",
+    "topic_title": "Наказывать или договариваться: что работает",
+    "text_ru": "Muammo: Родители часто не знают, как поддержать хорошие поступки ребёнка, и конфликт перерастает в ссору. → Tushuntirish: Исследования показывают, что позитивное подкрепление в 3‑4 раз эффективнее наказаний в формировании желаемого поведения (Skinner, 1953). Кроме того, совместное решение конфликтов повышает чувство ответственности и снижает агрессию у детей (Johnston & Mash, 2016). → Yechim: Вводите систему похвалы и небольших наград, а также регулярно проводите семейные обсуждения, где каждый может предложить решение проблемы. → #PozitivParenting",
+    "text_uz": "Muammo: Ota-onalar ko'p holatlarda bolaning yaxshi harakatlarini qanday qo'llab-quvvatlashni bilishmaydi, natijada nizolar jiddiylashadi. → Tushuntirish: Tadqiqotlar ko'rsatadiki, ijobiy rag'batlantirish jazoga nisbatan 3‑4 baravar samaraliroq (Skinner, 1953). Shuningdek, birgalikda muammolarni hal qilish bolalarning mas'uliyat hissini oshiradi va agressiyani kamaytiradi (Johnston & Mash, 2016). → Yechim: Kichik maqtovlar, mukofotlar tizimini joriy qiling va oilaviy yig'ilishlarda har kimga muammoni hal qilish imkoniyatini bering. → #PozitivParenting",
+    "hashtag": "#PozitivParenting",
+    "new_stage": "Этап 6: Поддержка позитивного поведения и совместное решение конфликтов",
+    "image_url": "https://image.pollinations.ai/prompt/parents%20praising%20child%2C%20family%20discussion%2C%20warm%20home%20atmosphere?width=1024&height=1024&nologo=true",
+    "news_title": "Шахматист Нодирбек Абдусатторов второй год подряд выиграл London Chess Classic",
+    "news_url": "https://www.gazeta.uz/ru/2026/12/05/nodirbek-abdusattorov-chess/"
   }
 ]
