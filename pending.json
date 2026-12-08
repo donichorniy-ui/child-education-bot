@@ -1090,5 +1090,18 @@
     "image_url": "https://image.pollinations.ai/prompt/diverse%20family%20discussing%20photo%20sharing%20on%20smartphone%20in%20warm%20home%20setting?width=1024&height=1024&nologo=true",
     "news_title": "Забота о природе начинается со школы",
     "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1344315?lang=ru"
+  },
+  {
+    "id": 1796724246,
+    "created_at": "2026-12-08T10:04:06.551256+00:00",
+    "topic_id": "gadgets_speech",
+    "topic_title": "Влияние гаджетов на развитие речи",
+    "text_ru": "Muammo: В школе многие дети не получают достаточной поддержки для развития речи. → Tushuntirish: Исследования UNESCO 2022 показали, что интеграция логопедических методик в учебный процесс повышает словарный запас на 15 %. Это способствует лучшему пониманию и выражению мыслей. → Yechim: Внедрить совместную программу развития речи с участием логопеда и обучить учителей методикам поддержки. → #MaktabdaNutq",
+    "text_uz": "Muammo: Maktabda ko'p bolalar nutq rivojlanishiga yetarli qo'llab-quvvatlash olmaydi. → Tushuntirish: 2022-yil UNESCO tadqiqotiga ko'ra, maktabda logopedik metodlarni qo'llash so'z boyligini 15% ga oshiradi. Bu usul bolalarning til ko'nikmalarini mustahkamlaydi va o'qish motivatsiyasini oshiradi. → Yechim: Maktab bilan hamkorlikda maxsus nutq rivojlantirish dasturini joriy etish va o'qituvchilarni treningdan o'tkazish tavsiya etiladi. → #MaktabdaNutq",
+    "hashtag": "#MaktabdaNutq",
+    "new_stage": "Этап 7: Сотрудничество с образовательными учреждениями и поддержка речи в школе",
+    "image_url": "https://image.pollinations.ai/prompt/diverse%20classroom%20with%20teacher%20and%20children%20engaging%20in%20speech%20activities%2C%20bright%20colors?width=1024&height=1024&nologo=true",
+    "news_title": "Казахстан представил опыт внедрения искусственного интеллекта в школьное образование на международной конференции AI Journey 2026",
+    "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1341404?lang=ru"
   }
 ]
