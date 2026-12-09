@@ -1116,5 +1116,18 @@
     "image_url": "https://image.pollinations.ai/prompt/parent%20and%20toddler%20playing%20with%20colorful%20building%20blocks%20inspired%20by%20cartoon%20characters?width=1024&height=1024&nologo=true",
     "news_title": "Вводятся новые механизмы поддержки и профессионального развития педагогов",
     "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1343239?lang=ru"
+  },
+  {
+    "id": 1796810513,
+    "created_at": "2026-12-09T10:01:53.328985+00:00",
+    "topic_id": "ai_dependency",
+    "topic_title": "«Мой ребёнок не может думать без ИИ»",
+    "text_ru": "Muammo: Ребенок воспринимает ИИ как главный источник знаний, отодвигая семейные ценности. → Tushuntirish: Исследования UNESCO (2022) показывают, что совместные семейные обсуждения технологий укрепляют цифровую грамотность и сохраняют культурную идентичность. Данные Pew Research (2023) подтверждают, что участие в семейных проектах улучшает интеграцию ИИ без потери традиций. → Yechim: Организуйте семейные проекты, где ИИ помогает изучать историю и культуру Узбекистана, а затем обсуждайте результаты вместе. → #AI_va_Oila",
+    "text_uz": "Muammo: Bola AI ni asosiy bilim manbai deb hisoblaydi, oilaviy qadriyatlarni orqaga suradi. → Tushuntirish: UNESCO (2022) tadqiqotlari shuni ko‘rsatadiki, oilaviy texnologiya muhokamalari raqamli savodxonlikni mustahkamlaydi va madaniy identitetni saqlaydi. Pew Research (2023) ma’lumotlari esa, oilaviy loyihalarda ishtirok etuvchi bolalar AI ni an’anaviy qadriyatlar bilan muvozanatli birlashtirishga qodir ekanligini tasdiqlaydi. → Yechim: Oila bilan birgalikda AI yordamida O‘zbekiston tarixi va madaniyatini o‘rganish loyihalarini tashkil qiling, keyin natijalarni birgalikda muhokama qiling. → #AI_va_Oila",
+    "hashtag": "#AI_va_Oila",
+    "new_stage": "Этап 7 – Интеграция ИИ в семейные ценности и традиции",
+    "image_url": null,
+    "news_title": "FAWCAR заходит в Узбекистан. Два электромобиля и восемь лет гарантии на батарею",
+    "news_url": "https://podrobno.uz/cat/obchestvo/fawcar-zakhodit-v-uzbekistan-dva-elektromobilya-i-vosem-let-garantii-na-batareyu/"
   }
 ]
