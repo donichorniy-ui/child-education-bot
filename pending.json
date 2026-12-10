@@ -1129,5 +1129,18 @@
     "image_url": null,
     "news_title": "FAWCAR заходит в Узбекистан. Два электромобиля и восемь лет гарантии на батарею",
     "news_url": "https://podrobno.uz/cat/obchestvo/fawcar-zakhodit-v-uzbekistan-dva-elektromobilya-i-vosem-let-garantii-na-batareyu/"
+  },
+  {
+    "id": 1796869954,
+    "created_at": "2026-12-10T02:32:34.618368+00:00",
+    "topic_id": "school_prison",
+    "topic_title": "«Школа — тюрьма»: почему пропадает желание учиться",
+    "text_ru": "Muammo: Дети считают школу тюрьмой, потому что родители не участвуют в их учебе. → Tushuntirish: Исследования OECD показывают, что активное участие родителей повышает мотивацию учащихся на 20 %. → Yechim: Организовать совместные занятия и наставничество, где родители становятся партнёрами в обучении. → #RoditeliVShkole",
+    "text_uz": "Muammo: Bolalar maktabni qamoqxona deb hisoblashadi, chunki ota-onalar ularning o‘qishiga jalb qilinmaydi. → Tushuntirish: OECD tadqiqotlari shuni ko‘rsatadiki, ota-onalarning faol ishtiroki o‘quvchilarning motivatsiyasini 20% ga oshiradi. → Yechim: Ota-onalar bilan birgalikda darslar va murabbiylik dasturini tashkil etish, ularni o‘qish hamkoriga aylantirish. → #OtaOnalarMaktabda",
+    "hashtag": "#RoditeliVShkole",
+    "new_stage": "Этап 7: Вовлечение родителей и наставничество в процесс обучения",
+    "image_url": "https://image.pollinations.ai/prompt/Parent%20and%20child%20collaborating%20on%20a%20digital%20learning%20project%2C%20colorful%20supportive%20atmosphere?width=1024&height=1024&nologo=true",
+    "news_title": "New curriculum will prepare 'children for the future', minister tells MPs",
+    "news_url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss"
   }
 ]
