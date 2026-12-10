@@ -1142,5 +1142,18 @@
     "image_url": "https://image.pollinations.ai/prompt/Parent%20and%20child%20collaborating%20on%20a%20digital%20learning%20project%2C%20colorful%20supportive%20atmosphere?width=1024&height=1024&nologo=true",
     "news_title": "New curriculum will prepare 'children for the future', minister tells MPs",
     "news_url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 1796930290,
+    "created_at": "2026-12-10T19:18:10.791785+00:00",
+    "topic_id": "dyslexia",
+    "topic_title": "Дислексия и дисграфия: как распознать",
+    "text_ru": "Muammo: Неуверенность подростка в выборе профессии из‑за дислексии. → Tushuntirish: Исследования показывают, что около 70 % студентов с дислексией сталкиваются с трудностями при профессиональном выборе, часто из‑за недостатка информации и поддержки. → Yechim: Организовать профориентацию с участием логопедов, психологов и наставников, использовать адаптивные тесты и программы развития навыков. → #DisleksiyaYordam",
+    "text_uz": "Muammo: Disleksiya sababli o'quvchi kelajak kasbini tanlashda ishonchsizlik his qiladi. → Tushuntirish: Tadqiqotlar shuni ko'rsatadiki, disleksiya bilan yashovchi yoshlarning 70% ga yaqinlari kasb tanlashda ma'lumot va qo'llab-quvvatlash yetishmasligi tufayli qiyinchiliklarga duch keladi. → Yechim: Logoped, psixolog va murabbiylar ishtirokida kasbiy yo'naltirish sessiyalarini tashkil etish, moslashtirilgan testlar va ko'nikma rivojlantirish dasturlaridan foydalanish. → #DisleksiyaYordam",
+    "hashtag": "#DisleksiyaYordam",
+    "new_stage": "Этап 7: Профессиональная ориентация и адаптация к высшему образованию",
+    "image_url": "https://image.pollinations.ai/prompt/teen%20with%20books%20and%20laptop%2C%20supportive%20mentor%2C%20bright%20classroom%2C%20inclusive%20atmosphere?width=1024&height=1024&nologo=true",
+    "news_title": "В России запустили приложение на основе ИИ для перевода жестового языка",
+    "news_url": "https://uza.uz/ru/posts/v-rossii-zapustili-prilozhenie-na-osnove-ii-dlya-perevoda-zhestovogo-yazyka_956354"
   }
 ]
