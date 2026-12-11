@@ -1155,5 +1155,18 @@
     "image_url": "https://image.pollinations.ai/prompt/teen%20with%20books%20and%20laptop%2C%20supportive%20mentor%2C%20bright%20classroom%2C%20inclusive%20atmosphere?width=1024&height=1024&nologo=true",
     "news_title": "В России запустили приложение на основе ИИ для перевода жестового языка",
     "news_url": "https://uza.uz/ru/posts/v-rossii-zapustili-prilozhenie-na-osnove-ii-dlya-perevoda-zhestovogo-yazyka_956354"
+  },
+  {
+    "id": 1796983195,
+    "created_at": "2026-12-11T09:59:55.608929+00:00",
+    "topic_id": "adhd",
+    "topic_title": "СДВГ: это не «плохое воспитание»",
+    "text_ru": "Muammo: Переход к работе вызывает стресс у подростков с СДВГ. → Tushuntirish: Исследования показывают, что 60% молодых людей с СДВГ сталкиваются с трудностями при трудоустройстве, часто из‑за недостатка навыков саморегуляции и организации. Поддержка карьерного консультанта и адаптивные стратегии помогают снизить риск профессионального выгорания. → Yechim: Предложите профессиональное ориентирование, наставничество и гибкие условия труда, а также обучение тайм‑менеджменту. → #SDVGcareer",
+    "text_uz": "Muammo: Ishga o‘tkazish SDVG bolalarida stressga olib keladi. → Tushuntirish: Tadqiqotlar shuni ko‘rsatadiki, SDVG bo‘lgan yoshlar orasida 60% ishga joylashishda muammolarga duch keladi, bu asosan o‘zini boshqarish va rejalashtirish ko‘nikmalarining yetishmasligi sababli. Kasbiy maslahat va moslashtirilgan strategiyalar bu xavfni kamaytiradi. → Yechim: Kasbiy yo‘naltirish, mentorlik, mos ish sharoitlari va vaqtni boshqarish bo‘yicha treninglar taklif eting. → #SDVGcareer",
+    "hashtag": "#SDVGcareer",
+    "new_stage": "Этап 7: Поддержка в профессиональном выборе и адаптации на рабочем месте",
+    "image_url": "https://image.pollinations.ai/prompt/supportive%20office%20setting%2C%20teen%20with%20ADHD%20working%2C%20bright%20colors%2C%20inclusive%2C%20calm%20atmosphere?width=1024&height=1024&nologo=true",
+    "news_title": "340 тысяч педагогов повысили квалификацию по применению искусственного интеллекта",
+    "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1343243?lang=ru"
   }
 ]
