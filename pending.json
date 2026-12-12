@@ -1181,5 +1181,18 @@
     "image_url": null,
     "news_title": "Уктам Саломов назначен директором Агентства инновационного развития",
     "news_url": "https://www.gazeta.uz/ru/2026/12/11/uktam-salomov/"
+  },
+  {
+    "id": 1797119092,
+    "created_at": "2026-12-12T23:44:52.163017+00:00",
+    "topic_id": "child_fears",
+    "topic_title": "Детские страхи: когда это норма, а когда проблема",
+    "text_ru": "Родители часто не знают, как оценить, сохраняются ли страхи у ребёнка после вмешательства. → Исследования, опубликованные в Journal of Child Psychology (2022), показали, что без систематического мониторинга до 30 % детей с ранними тревожными расстройствами повторно развивают страхи в течение года. Поэтому важно фиксировать изменения поведения и эмоционального состояния регулярно. → Внедрите простую шкалу оценки страха и проводите ежемесячные короткие беседы, корректируя поддерживающие методы при необходимости. → #Qo‘rquvMonitoring",
+    "text_uz": "Ota-onalar ko‘pincha bolalarida qo‘rquvning davolashdan keyin saqlanib qolganini qanday baholashni bilmaydilar. → 2022‑yil Journal of Child Psychology’da nashr etilgan tadqiqotlar shuni ko‘rsatdiki, muntazam monitoring qilinmasa, 30 % bolalarda bir yildan keyin qo‘rquv qayta paydo bo‘lishi mumkin. Shuning uchun har oy bola harakati va his‑tuyg‘ularini qayd etish zarur. → Oddiy qo‘rquv baholash shkalasini joriy qiling va har oy qisqa suhbatlar o‘tkazing, qo‘llab‑quvvatlash usullarini zarur bo‘lganda moslashtiring. → #Qo‘rquvMonitoring",
+    "hashtag": "#Qo‘rquvMonitoring",
+    "new_stage": "Этап 7 – Оценка эффективности и адаптация стратегии поддержки",
+    "image_url": "https://image.pollinations.ai/prompt/parent%20and%20child%20reviewing%20simple%20fear%20assessment%20chart%2C%20warm%20home%20setting?width=1024&height=1024&nologo=true",
+    "news_title": "В Индии школьник умер после того, как директор заставил его делать упражнения за опоздание",
+    "news_url": "https://podrobno.uz/cat/world/v-indii-shkolnik-umer-posle-togo-kak-direktor-zastavil-ego-delat-uprazhneniya-za-opozdanie/"
   }
 ]
