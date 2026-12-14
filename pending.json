@@ -1220,5 +1220,18 @@
     "image_url": "https://image.pollinations.ai/prompt/parent%20praising%20child%20choosing%20a%20learning%20task%2C%20warm%20supportive%20atmosphere%2C%20bright%20colors?width=1024&height=1024&nologo=true",
     "news_title": "Два гражданина Узбекистана погибли в ДТП в Казахстане",
     "news_url": "https://www.gazeta.uz/ru/2026/12/12/kz/"
+  },
+  {
+    "id": 1797280176,
+    "created_at": "2026-12-14T20:29:36.415247+00:00",
+    "topic_id": "morning_routine",
+    "topic_title": "Утро без слёз: как собраться в школу за 20 минут",
+    "text_ru": "Muammo: Утром дети часто приходят домой уставшими и без мотивации к следующему дню. → Tushuntirish: Исследования показывают, что 5‑минутный вечерний разговор улучшает эмоциональное состояние ребёнка на 30 %. За это время родители могут обсудить возникшие за день проблемы и планы на завтра. → Yechim: Ежедневно уделяйте 5 минут вечернему семейному диалогу: подведите итоги дня и сформулируйте цель на следующий день. → #УтроБезСлёз",
+    "text_uz": "Muammo: Erta bolalar kun oxirida charchagan va ertangi kun uchun motivatsiyasiz bo'lashadi. → Tushuntirish: Tadqiqotlar shuni ko'rsatadiki, 5 daqiqalik kechki suhbat bola emosional holatini 30% ga yaxshilaydi. Bu vaqt ichida ota-ona bolaga kun davomida yuzaga kelgan muammolarni muhokama qilishga imkon beradi. → Yechim: Har kuni kechqurun 5 daqiqalik oilaviy suhbat o'tkazing, kunni tahlil qiling va ertangi reja tuzing. → #УтроБезСлёз",
+    "hashtag": "#УтроБезСлёз",
+    "new_stage": "Этап 7: Вечерний рефлекс и подготовка к следующему дню",
+    "image_url": "https://image.pollinations.ai/prompt/a%20calm%20family%20having%20a%20short%20evening%20chat%20at%20kitchen%20table%2C%20warm%20lighting?width=1024&height=1024&nologo=true",
+    "news_title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
+    "news_url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html"
   }
 ]
