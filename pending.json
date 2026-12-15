@@ -1233,5 +1233,18 @@
     "image_url": "https://image.pollinations.ai/prompt/a%20calm%20family%20having%20a%20short%20evening%20chat%20at%20kitchen%20table%2C%20warm%20lighting?width=1024&height=1024&nologo=true",
     "news_title": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
     "news_url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html"
+  },
+  {
+    "id": 1797360021,
+    "created_at": "2026-12-15T18:40:21.268742+00:00",
+    "topic_id": "homework",
+    "topic_title": "Домашка без слёз: как помочь, не делая за ребёнка",
+    "text_ru": "Muammo: Ребёнок теряет интерес к домашке без внутренней мотивации → Tushuntirish: По данным теории самодетерминации Деси и Райана, поддержка автономии повышает внутреннюю мотивацию и успеваемость у детей; исследования 2000‑х показывают, что возможность выбора уменьшает стресс и усиливает вовлечённость → Yechim: Предоставляйте ребёнку выбор в заданиях, совместно ставьте цели и используйте простые системы самоконтроля, например, дневник достижений → #Motivatsiya",
+    "text_uz": "Muammo: Bolada ichki motivatsiya bo'lmaganda uy vazifasiga qiziqish pasayadi → Tushuntirish: Deci va Ryan ning o'zini belgilash nazariyasiga ko'ra, avtonomiya qo'llab-quvvatlanishi ichki motivatsiyani oshiradi; 2000‑yillarda olib borilgan tadqiqotlar ko'rsatadiki, tanlov imkoniyati bolalarning stressini kamaytiradi va jalb qilinishini kuchaytiradi → Yechim: Bolaga vazifalarda tanlov berish, birgalikda maqsadlar belgilash va oddiy o'z-o'zini nazorat qilish tizimlari, masalan, yutuq kundaligini qo'llash → #Motivatsiya",
+    "hashtag": "#Motivatsiya",
+    "new_stage": "Этап 7: Поддержка внутренней мотивации и развитие саморегуляции",
+    "image_url": null,
+    "news_title": "Во исполнение поручения Главы государства Касым-Жомарта Кемелевича Токаева в 2026 году впервые принята единая Концепция «Дети Казахстана» на 2026–2030 годы, объединяющая меры государственной политики в интересах порядка семи миллионов детей.",
+    "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1345768?lang=ru"
   }
 ]
