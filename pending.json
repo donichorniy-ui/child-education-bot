@@ -1259,5 +1259,18 @@
     "image_url": null,
     "news_title": "В Навоийской области выявили хищение 672 тонн угля, предназначенного для школ",
     "news_url": "https://podrobno.uz/cat/proisshestviya/v-navoiyskoy-oblasti-vyyavili-khishchenie-672-tonn-uglya-prednaznachennogo-dlya-shkol/"
+  },
+  {
+    "id": 1797454260,
+    "created_at": "2026-12-16T20:51:00.172516+00:00",
+    "topic_id": "food",
+    "topic_title": "Ребёнок мало ест: когда это проблема, а когда нет",
+    "text_ru": "Muammo: Ребёнок отказывается есть в школьной столовой, что может привести к недостатку питательных веществ. → Tushuntirish: Исследования показывают, что 30% детей в Узбекистане меняют пищевые привычки в школе, а отсутствие поддержки со стороны учителей снижает аппетит. Поддержка со стороны педагогов и создание приятной обстановки способствуют лучшему потреблению пищи. → Yechim: Включите в школьный рацион разнообразные блюда, организуйте совместные обеды и обучайте персонал методам поощрения детей к еде. → #ЗдоровоеПитаниеДляДетей",
+    "text_uz": "Muammo: Bola maktab oshxonasida ovqatlanishga rad etadi, bu esa oziq-moddalarning yetishmasligiga olib kelishi mumkin. → Tushuntirish: Tadqiqotlar shuni ko'rsatadiki, O'zbekistonda 30% bolalar maktabda ovqatlanish odatlarini o'zgartiradi, o'qituvchilarning qo'llab-quvvatlashi bo'lmasa ishtahasi pasayadi. Maktab muhitini qulay qilish va o'qituvchilarni rag'batlantirish bolalarning ovqat iste'molini oshiradi. → Yechim: Maktab menyusiga rang-barang taomlar kiritish, birgalikda ovqatlanish tadbirlarini tashkil etish va xodimlarga bolalarni rag'batlantirish usullarini o'rgatish. → #BolalarUchunSoglomOvqat",
+    "hashtag": "#ЗдоровоеПитаниеДляДетей",
+    "new_stage": "Этап 7: Интеграция здорового питания в школьную и внешкольную среду",
+    "image_url": "https://image.pollinations.ai/prompt/child%20eating%20balanced%20lunch%20at%20school%20table%2C%20colorful%20fruits%20and%20vegetables%2C%20supportive%20teachers%2C%20bright%20classroom?width=1024&height=1024&nologo=true",
+    "news_title": "Мужчину подозревают в присвоении 550 млн из 650 млн сумов, собранных на благотворительность",
+    "news_url": "https://www.gazeta.uz/ru/2026/12/16/charity/"
   }
 ]
