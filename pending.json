@@ -1311,5 +1311,18 @@
     "image_url": null,
     "news_title": "Зимние каникулы для школьников и студентов в Узбекистане увеличили до четырёх недель",
     "news_url": "https://www.gazeta.uz/ru/2026/12/16/holidays/"
+  },
+  {
+    "id": 1797567330,
+    "created_at": "2026-12-18T04:15:30.091707+00:00",
+    "topic_id": "lying",
+    "topic_title": "Ребёнок врёт: почему и что делать",
+    "text_ru": "Muammo: Ребёнок часто лжет, чтобы избежать наказания. → Tushuntirish: По данным исследования Университета Пенсильвании, дети, ощущающие эмпатию родителей, реже прибегают к лжи, так как понимают её влияние на близких. → Yechim: Учите ребёнка распознавать чувства других и обсуждайте, как ложь может их ранить, используя простые примеры. → #Halollik",
+    "text_uz": "Muammo: Bola jazodan qochish uchun ko'p vaqt yolg'on gapiradi. → Tushuntirish: Pensilvaniya universiteti tadqiqotiga ko'ra, ota-onalarning empatiyasini his qilgan bolalar yolg'onni kamroq ishlatadi, chunki ular uning boshqalarga qanday ta'sir qilishini tushunadi. → Yechim: Bola bilan birga boshqalarning his-tuyg'ularini aniqlashni o'rgating, yolg'onning ularni qanday ranjitishi haqida oddiy misollar bilan gapiring. → #Halollik",
+    "hashtag": "#Halollik",
+    "new_stage": "Этап 7: Развитие эмпатии и понимания последствий лжи",
+    "image_url": "https://image.pollinations.ai/prompt/Parent%20and%20child%20talking%20empathetically%20in%20warm%20home%2C%20illustration%20style?width=1024&height=1024&nologo=true",
+    "news_title": "Лишние дни отдыха обернутся дополнительной нагрузкой. В школах Узбекистана уплотнят программу",
+    "news_url": "https://podrobno.uz/cat/obchestvo/lishnie-dni-otdykha-obernutsya-dopolnitelnoy-nagruzkoy-v-shkolakh-uzbekistana-uplotnyat-programmu/"
   }
 ]
