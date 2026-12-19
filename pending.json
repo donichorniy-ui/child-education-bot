@@ -1363,5 +1363,18 @@
     "image_url": "https://image.pollinations.ai/prompt/two%20children%20playing%20peacefully%20with%20parents%20supervising%2C%20warm%20home%20interior?width=1024&height=1024&nologo=true",
     "news_title": "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’",
     "news_url": "https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html"
+  },
+  {
+    "id": 1797688424,
+    "created_at": "2026-12-19T13:53:44.683683+00:00",
+    "topic_id": "discipline",
+    "topic_title": "Наказывать или договариваться: что работает",
+    "text_ru": "Muammo: Родители часто не знают, как поддерживать достигнутый прогресс без постоянного контроля. → Tushuntirish: По данным исследования Калифорнийского университета, дети, получающие регулярную положительную обратную связь, сохраняют хорошие привычки дольше (2021). → Yechim: Введите систему поощрений за долгосрочное соблюдение правил и самостоятельные действия. → #RoditelstvoUz",
+    "text_uz": "Muammo: Ota-onalar ko'pincha erishilgan yutuqlarni doimiy nazorat bilan qo'llab-quvvatlashni bilmaydilar. → Tushuntirish: Kaliforniya universiteti tadqiqotiga ko'ra, ijobiy feedback olgan bolalar uzoq muddat yaxshi odatlarni saqlab qoladilar (2021). → Yechim: Qoidalarni uzoq muddatda bajarish va mustaqil harakatlar uchun rag'bat tizimini joriy qiling. → #OtaOnalarUzb",
+    "hashtag": "RoditelstvoUz",
+    "new_stage": "Этап 7: Укрепление устойчивых привычек через систематическое поощрение и рефлексию",
+    "image_url": "https://image.pollinations.ai/prompt/Parent%20and%20child%20celebrating%20achievement%2C%20bright%20colors%2C%20supportive%20atmosphere?width=1024&height=1024&nologo=true",
+    "news_title": "Трудовым мигрантам без официального договора могут разрешить покупать стаж для пенсии",
+    "news_url": "https://www.spot.uz/ru/2026/12/18/migrant-pensions/"
   }
 ]
