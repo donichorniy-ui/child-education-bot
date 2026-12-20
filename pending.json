@@ -1441,5 +1441,18 @@
     "image_url": null,
     "news_title": "В Москве заселили в хостел 150 узбекистанских строителей после вмешательства Агентства миграции",
     "news_url": "https://podrobno.uz/cat/obchestvo/v-moskve-zaselili-v-khostel-150-uzbekistanskikh-stroiteley-posle-vmeshatelstva-agentstva-migratsii/"
+  },
+  {
+    "id": 1797808080,
+    "created_at": "2026-12-20T23:08:00.053900+00:00",
+    "topic_id": "ai_dependency",
+    "topic_title": "«Мой ребёнок не может думать без ИИ»",
+    "text_ru": "Muammo: Ребенок считает, что без ИИ он не может принимать решения в реальной жизни. → Tushuntirish: По данным ЮНИСЕФ, чрезмерное полагание на ИИ снижает развитие самостоятельного мышления и навыков решения проблем у детей. → Yechim: Вводите еженедельные семейные обсуждения без цифровых устройств, стимулируя критическое мышление и самостоятельные выводы. → #AIbalans",
+    "text_uz": "Muammo: Bola AI bo'lmasdan hayotiy qarorlar qabul qila olmaydi. → Tushuntirish: UNICEF ma'lumotiga ko'ra, ortiqcha AIga tayanish bolalarning mustaqil fikrlash va muammo yechish ko'nikmalarini pasaytiradi. → Yechim: Har hafta oilaviy “offline” muhokamalar o'tkazing, bolani mustaqil fikrga rag'batlantiring. → #AIbalans",
+    "hashtag": "#AIbalans",
+    "new_stage": "Этап 8 – Оценка и адаптация использования ИИ в течение жизненного цикла ребёнка",
+    "image_url": "https://image.pollinations.ai/prompt/family%20discussing%20around%20table%20without%20devices%2C%20child%20thinking%2C%20warm%20lighting%2C%20modern%20home%2C%20digital%20balance?width=1024&height=1024&nologo=true",
+    "news_title": "Завершился визит делегации IBSA в Узбекистан",
+    "news_url": "https://uza.uz/ru/posts/zavershilsya-vizit-delegacii-ibsa-v-uzbekistan_961685"
   }
 ]
