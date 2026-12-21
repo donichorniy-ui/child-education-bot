@@ -1467,5 +1467,18 @@
     "image_url": "https://image.pollinations.ai/prompt/students%20collaborating%20with%20mentor%2C%20modern%20classroom%2C%20career%20tools%2C%20bright%20hopeful%20atmosphere?width=1024&height=1024&nologo=true",
     "news_title": "35 лет независимости – основа будущего Казахстана",
     "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1350309?lang=ru"
+  },
+  {
+    "id": 1797874784,
+    "created_at": "2026-12-21T17:39:44.913609+00:00",
+    "topic_id": "dyslexia",
+    "topic_title": "Дислексия и дисграфия: как распознать",
+    "text_ru": "Muammo: После окончания университета выпускники с дислексией часто сталкиваются с трудностями при поиске работы. → Tushuntirish: Исследования показывают, что 70% работодателей не знакомы с особенностями дислексии, что приводит к недооценке способностей таких специалистов. При этом адаптивные интервью и тесты повышают шансы трудоустройства. → Yechim: Предлагаем проводить карьерные консультации, тренинги по самопрезентации и сотрудничать с компаниями, внедряющими инклюзивные практики. → #disleksiyaKaryera",
+    "text_uz": "Muammo: Universitetni tamomlagandan so'ng disleksiya bilan yashovchi bitiruvchilar ish topishda qiyinchiliklarga duch kelishadi. → Tushuntirish: Tadqiqotlarga ko'ra, ish beruvchilarning 70% disleksiya haqida yetarli ma'lumotga ega emas, bu esa ularning qobiliyatlarini past baholashga olib keladi. Moslashtirilgan suhbatlar va testlar ishga joylashish imkoniyatini oshiradi. → Yechim: Karyera maslahatlari, o'zini tanishtirish treninglari va inkluziv amaliyotlarni joriy qilgan kompaniyalar bilan hamkorlikni taklif qilamiz. → #disleksiyaKaryera",
+    "hashtag": "#disleksiyaKaryera",
+    "new_stage": "Этап 8: Поддержка в трудоустройстве и карьерном росте",
+    "image_url": "https://image.pollinations.ai/prompt/young%20professional%20with%20dyslexia%20using%20assistive%20tech%20in%20modern%20office?width=1024&height=1024&nologo=true",
+    "news_title": "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’",
+    "news_url": "https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html"
   }
 ]
