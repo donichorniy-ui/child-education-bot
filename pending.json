@@ -1480,5 +1480,18 @@
     "image_url": "https://image.pollinations.ai/prompt/young%20professional%20with%20dyslexia%20using%20assistive%20tech%20in%20modern%20office?width=1024&height=1024&nologo=true",
     "news_title": "They Work in Silicon Valley but Fly Back for Finals. They’re ‘Vibeschooling.’",
     "news_url": "https://www.nytimes.com/2026/12/15/business/vibeschooling-ai-college-students.html"
+  },
+  {
+    "id": 1797904728,
+    "created_at": "2026-12-22T01:58:48.191592+00:00",
+    "topic_id": "adhd",
+    "topic_title": "СДВГ: это не «плохое воспитание»",
+    "text_ru": "Muammo: Трудности в управлении личными финансами у взрослых с СДВГ. → Tushuntirish: Исследования показывают, что у людей с СДВГ часто наблюдается импульсивное расходование и проблемы с планированием бюджета. Это связано с нарушением исполнительных функций мозга, отвечающих за самоконтроль. → Yechim: Разработайте простую систему бюджетирования с автоматическими напоминаниями и поддержкой финансового консультанта. → #СДВГФинансы",
+    "text_uz": "Muammo: ADHDli kattalarda shaxsiy moliyani boshqarishdagi qiyinchiliklar. → Tushuntirish: Tadqiqotlar ko'rsatadiki, ADHDga ega odamlar impulsiv xarajatlar va byudjet rejalashtirishda muammolarga duch kelishadi. Bu miyadagi ijro funktsiyalari, ya'ni o'zini nazorat qilish bilan bog'liq. → Yechim: Oddiy byudjet tizimini avtomatik eslatmalar va moliyaviy maslahat bilan joriy qiling. → #ADHDmoliyaviy",
+    "hashtag": "#СДВГФинансы",
+    "new_stage": "Этап 8: Финансовая грамотность и управление личными финансами",
+    "image_url": "https://image.pollinations.ai/prompt/illustration%20of%20a%20calm%20adult%20with%20planner%2C%20calculator%2C%20and%20budget%20charts?width=1024&height=1024&nologo=true",
+    "news_title": "232 ученика сельских школ завоевали медали республиканской олимпиады",
+    "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1347777?lang=ru"
   }
 ]
