@@ -1493,5 +1493,18 @@
     "image_url": "https://image.pollinations.ai/prompt/illustration%20of%20a%20calm%20adult%20with%20planner%2C%20calculator%2C%20and%20budget%20charts?width=1024&height=1024&nologo=true",
     "news_title": "232 ученика сельских школ завоевали медали республиканской олимпиады",
     "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1347777?lang=ru"
+  },
+  {
+    "id": 1797937404,
+    "created_at": "2026-12-22T11:03:24.771192+00:00",
+    "topic_id": "school_anxiety",
+    "topic_title": "Ребёнок часто болеет перед школой",
+    "text_ru": "Muammo частые пропуски занятий из‑за заболеваний у ребёнка. → Tushuntirish По данным ВОЗ, стресс и ослабленный иммунитет снижают успеваемость, а мониторинг помогает вовремя вмешаться. → Yechim Внедрить мобильные приложения для ежедневного контроля симптомов и общения с врачом. → #ZdoroveDetey",
+    "text_uz": "Muammo bolalarda kasalliklar tufayli darsdan muntazam qolish. → Tushuntirish WHO ma'lumotiga ko'ra, stress va immunitet pasayishi o'quv natijalariga salbiy ta'sir ko'rsatadi, monitoring erta aralashuvga yordam beradi. → Yechim bolalarning simptomlarini kunlik nazorat qilish va shifokor bilan aloqada bo'lish uchun mobil ilovalarni joriy etish. → #BolalarSalomatligi",
+    "hashtag": "#ZdoroveDetey",
+    "new_stage": "Этап 8: Интеграция цифровых инструментов для мониторинга здоровья детей",
+    "image_url": "https://image.pollinations.ai/prompt/children%20using%20health%20monitoring%20app%20on%20tablet%2C%20school%20setting%2C%20bright%20colors?width=1024&height=1024&nologo=true",
+    "news_title": "Государство и гражданское общество: диалог, доверие и взаимодействие",
+    "news_url": "https://uza.uz/ru/posts/gosudarstvo-i-grazhdanskoe-obschestvo-dialog-doverie-i-vzaimodeystvie_962464"
   }
 ]
