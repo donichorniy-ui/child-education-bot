@@ -1545,5 +1545,18 @@
     "image_url": "https://image.pollinations.ai/prompt/a%20child%20calmly%20reflecting%20after%20a%20mistake%2C%20bright%20classroom%2C%20supportive%20teacher%2C%20warm%20colors?width=1024&height=1024&nologo=true",
     "news_title": "Ofsted school inspections shaken up after union criticism",
     "news_url": "https://www.bbc.co.uk/news/articles/c3n0lpe572geo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+    "id": 1798051501,
+    "created_at": "2026-12-23T18:45:01.660375+00:00",
+    "topic_id": "morning_routine",
+    "topic_title": "Утро без слёз: как собраться в школу за 20 минут",
+    "text_ru": "Проблема: Утром дети часто просыпаются сонными и медленно реагируют. → Исследования показывают, что 5‑минутная лёгкая зарядка повышает уровень кортизола и улучшает внимание у детей (Harvard 2020). → Включите в утренний график простую растяжку или прыжки на месте на 2‑3 минуты. → #УтроБезСлез",
+    "text_uz": "Muammo: Ertalab bolalar ko'p uxlab uyg'onib, sekin harakat qilishadi. → Tadqiqotlar shuni ko'rsatadiki, 5 daqiqalik yengil mashq kortizol darajasini oshiradi va diqqatni kuchaytiradi (Harvard 2020). → Ertalab rejangizga 2‑3 daqiqalik cho'zilish yoki sakrash mashqlarini qo'shing. → #UtroBezSlez",
+    "hashtag": "#УтроБезСлез",
+    "new_stage": "Этап 8: Утреннее пробуждение с лёгкой зарядкой",
+    "image_url": "https://image.pollinations.ai/prompt/happy%20child%20stretching%20in%20bright%20kitchen%20sunrise%20school%20bag%20ready?width=1024&height=1024&nologo=true",
+    "news_title": "\"Северсталь\" в овертайме переиграла \"Авангард\" в матче КХЛ",
+    "news_url": "https://ria.ru/20261223/kkhl-2140827422.html"
   }
 ]
