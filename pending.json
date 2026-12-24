@@ -1571,5 +1571,18 @@
     "image_url": "https://image.pollinations.ai/prompt/child%20doing%20a%20real-life%20project%20with%20books%20and%20tools%2C%20bright%2C%20supportive%20atmosphere?width=1024&height=1024&nologo=true",
     "news_title": "К 35-летию Независимости Казахстана наградили работников образования",
     "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1350428?lang=ru"
+  },
+  {
+    "id": 1798091491,
+    "created_at": "2026-12-24T05:51:31.157081+00:00",
+    "topic_id": "reading",
+    "topic_title": "Как привить любовь к чтению, если ребёнок не хочет",
+    "text_ru": "Muammo: Ребёнок теряет интерес к традиционному чтению, предпочитая экраны. → Tushuntirish: По данным исследования Common Sense Media 2020, интерактивные цифровые книги повышают вовлечённость детей на 30 %. При этом совместное использование приложений укрепляет навыки понимания текста. → Yechim: Включите в процесс чтения образовательные приложения и аудиокниги, совместно исследуя их функции. → #DigitalReadingUz",
+    "text_uz": "Muammo: Bola an'anaviy kitob o'qishga qiziqmasdan, ekranlarga yo'naladi. → Tushuntirish: Common Sense Media 2020 tadqiqotiga ko'ra, interaktiv raqamli kitoblar bolalarning ishtirokini 30% ga oshiradi. Ota-ona bilan birgalikda ilovalarni ishlatish matn tushunishni mustahkamlaydi. → Yechim: O'qish jarayoniga ta'limiy ilovalar va audio kitoblarni qo'shing, birgalikda funksiyalarini o'rganing. → #DigitalReadingUz",
+    "hashtag": "#DigitalReadingUz",
+    "new_stage": "Этап 8: Интеграция цифровых интерактивных ресурсов",
+    "image_url": "https://image.pollinations.ai/prompt/child%20reading%20tablet%20colorful%20bookshelf%20family%20cozy%20corner?width=1024&height=1024&nologo=true",
+    "news_title": "«Алокабанк» и Apex Bank получили лицензии на исламский банкинг",
+    "news_url": "https://www.spot.uz/ru/2026/12/23/aloqabank-apex-bank/"
   }
 ]
