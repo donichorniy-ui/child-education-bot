@@ -1636,5 +1636,18 @@
     "image_url": null,
     "news_title": "В Узбекистане изменили правила назначения судей и уточнили понятие молодой семьи",
     "news_url": "https://podrobno.uz/cat/obchestvo/v-uzbekistane-izmenili-pravila-naznacheniya-sudey-i-utochnili-ponyatie-molodoy-semi/"
+  },
+  {
+    "id": 1798232948,
+    "created_at": "2026-12-25T21:09:08.167070+00:00",
+    "topic_id": "lying",
+    "topic_title": "Ребёнок врёт: почему и что делать",
+    "text_ru": "Muammo: Ребёнок часто скрывает правду, чтобы избежать наказания, что приводит к потере доверия. → Tushuntirish: Исследования показывают, что у детей, которые учатся принимать последствия своих действий, снижается частота лжи. При этом развитие навыков самоконтроля помогает им оценивать долгосрочные выгоды честности. → Yechim: Вводим семейные «контракты» с четкими последствиями и поощрениями за выполнение обязательств, а также практикуем техники саморефлексии после конфликтов. → #ЧестностьВсем",
+    "text_uz": "Muammo: Bola jazoni oldini olish uchun haqiqatni yashiradi, bu ishonchni yo'qotadi. → Tushuntirish: Tadqiqotlar shuni ko'rsatadiki, harakatlari uchun javobgarlikni qabul qilgan bolalarda yolg'on qilish darajasi pasayadi. O'zini boshqarish ko'nikmalarini rivojlantirish uzoq muddatli halollik foydasini baholashga yordam beradi. → Yechim: Oila ichida aniq natijalar va mukofotlar bilan 'shartnomalar' tuzish, konfliktlardan keyin o'zini tahlil qilish mashqlarini joriy etish. → #HalollikHarYerde",
+    "hashtag": "#ЧестностьВсем",
+    "new_stage": "Этап 8: Формирование ответственности и саморегуляции",
+    "image_url": "https://image.pollinations.ai/prompt/Family%20discussing%20a%20responsibility%20contract%2C%20warm%20lighting%2C%20realistic%20illustration?width=1024&height=1024&nologo=true",
+    "news_title": "Казахстанские школьники отдохнут на зимних каникулах 14 дней",
+    "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1356579?lang=ru"
   }
 ]
