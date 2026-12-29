@@ -1766,5 +1766,18 @@
     "image_url": "https://image.pollinations.ai/prompt/Parent%20and%20toddler%20reviewing%20screen%20time%20chart%2C%20bright%20colors%2C%20friendly%20illustration?width=1024&height=1024&nologo=true",
     "news_title": "Аделина Орокеева стала специальной гостьей республиканской новогодней ёлки от имени Президента",
     "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1356164?lang=ru"
+  },
+  {
+    "id": 1798512507,
+    "created_at": "2026-12-29T02:48:27.206765+00:00",
+    "topic_id": "ai_dependency",
+    "topic_title": "«Мой ребёнок не может думать без ИИ»",
+    "text_ru": "Muammo: Ребёнок испытывает тревожность и снижение концентрации из‑за постоянного взаимодействия с ИИ. → Tushuntirish: Исследования WHO 2022 показывают, что более 3 часов непрерывного использования ИИ‑сервисов повышают уровень стресса у детей. Психологические исследования Университета Токио 2021 подтверждают, что цифровой переизбыток ухудшает способность к саморегуляции. → Yechim: Внедрите практики цифрового детокса и техники осознанности, ограничивая время ИИ‑активности и обучая ребёнка управлять эмоциями. → #DigitalWellbeingUZ",
+    "text_uz": "Muammo: Bola doimiy IA bilan ishlash tufayli xavotir va diqqatni jamlashda qiyinchiliklarga duch keladi. → Tushuntirish: WHO 2022 tadqiqotlari IA xizmatlarini 3 soatdan ortiq uzluksiz ishlatish bolalarda stress darajasini oshiradi, deb ko‘rsatdi. Tokio universiteti 2021 yildagi psixologik tadqiqotlar raqamli ortiqchalik o‘zini boshqarish qobiliyatini pasaytiradi, deydi. → Yechim: Raqamli detox va ongli amaliyotlarni joriy etib, IA vaqtini cheklab, bolani his-tuyg‘ularini boshqarishga o‘rgating. → #DigitalWellbeingUZ",
+    "hashtag": "#DigitalWellbeingUZ",
+    "new_stage": "Этап 9 – Поддержка психоэмоционального благополучия в цифровую эпоху",
+    "image_url": "https://image.pollinations.ai/prompt/A%20child%20practicing%20mindfulness%20beside%20a%20laptop%2C%20soft%20pastel%20colors?width=1024&height=1024&nologo=true",
+    "news_title": "В организациях образования совершенствуются механизмы раннего выявления склонности несовершеннолетних к зависимостям",
+    "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1354916?lang=ru"
   }
 ]
