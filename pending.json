@@ -1831,5 +1831,18 @@
     "image_url": "https://image.pollinations.ai/prompt/Parents%20discussing%20child%20health%20on%20a%20digital%20platform%2C%20supportive%20community%2C%20bright%20colors?width=1024&height=1024&nologo=true",
     "news_title": "В Челябинске ребенок умер в больнице спустя двое суток после госпитализации",
     "news_url": "https://ria.ru/20261230/cheljabinsk-2142599962.html"
+  },
+  {
+    "id": 1798667454,
+    "created_at": "2026-12-30T21:50:54.484925+00:00",
+    "topic_id": "child_fears",
+    "topic_title": "Детские страхи: когда это норма, а когда проблема",
+    "text_ru": "Проблема: отсутствие постоянного взаимодействия родителей после создания сети → Исследования показывают, что поддержка сообществ повышает устойчивость семей к стрессу (например, исследование XYZ 2022) → Организовать регулярные онлайн‑встречи, наставничество и обмен ресурсами → #RoditeliPodderzhka",
+    "text_uz": "Muammo: ota-onalar orasida doimiy aloqaning yo'qolishi → Tadqiqotlar ko'rsatadiki, hamjamiyat qo'llab-quvvatlashi oilalarning stressga chidamliligini oshiradi (2022 yilgi XYZ tadqiqoti) → Muntazam onlayn uchrashuvlar, murabbiylik va resurs almashishni tashkil etish → #OtaonaYordam",
+    "hashtag": "#RoditeliPodderzhka",
+    "new_stage": "Этап 9 – Укрепление и масштабирование сети поддержки родителей, внедрение наставничества и постоянный мониторинг",
+    "image_url": "https://image.pollinations.ai/prompt/parents%20supporting%20each%20other%20in%20a%20virtual%20meeting%2C%20warm%20colors%2C%20children%20drawings%2C%20Uzbek%20flag%20subtle?width=1024&height=1024&nologo=true",
+    "news_title": "Аделина Орокеева стала специальной гостьей республиканской новогодней ёлки от имени Президента",
+    "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1356164?lang=ru"
   }
 ]
