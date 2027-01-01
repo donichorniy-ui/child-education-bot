@@ -1883,5 +1883,18 @@
     "image_url": "https://image.pollinations.ai/prompt/morning%20family%20with%20timer%2C%20child%20ready%2C%20bright%20kitchen%2C%20no%20stress?width=1024&height=1024&nologo=true",
     "news_title": "Главой государства подписан Закон Республики Казахстан «О комплексной поддержке детей с особыми потребностями в развитии»",
     "news_url": "https://www.gov.kz/memleket/entities/edu/press/news/details/1359095?lang=ru"
+  },
+  {
+    "id": 1798805672,
+    "created_at": "2027-01-01T12:14:32.871353+00:00",
+    "topic_id": "homework",
+    "topic_title": "Домашка без слёз: как помочь, не делая за ребёнка",
+    "text_ru": "Muammo: Ребенок теряет интерес к учебе без видимых результатов. → Tushuntirish: Исследования показывают, что регулярный мониторинг прогресса повышает мотивацию и успеваемость (Hattie, 2009). → Yechim: Введите еженедельный обзор выполненных заданий и корректировку целей. → #домашка_без_слёз",
+    "text_uz": "Muammo: Bola o'zini o'qishda natijasiz his qiladi. → Tushuntirish: Tadqiqotlar ko'rsatadiki, muntazam progress monitoring motivatsiyani 30% ga oshiradi (Hattie, 2009). → Yechim: Har hafta bajarilgan topshiriqlarni ko'rib chiqish va maqsadlarni qayta belgilash. → #uyda_o'qish",
+    "hashtag": "#домашка_без_слёз",
+    "new_stage": "Этап 9: Мониторинг прогресса и адаптация учебных стратегий",
+    "image_url": "https://image.pollinations.ai/prompt/Parent%20and%20child%20reviewing%20weekly%20homework%20progress%20chart%20at%20home?width=1024&height=1024&nologo=true",
+    "news_title": "В Узбекистане создадут миграционные центры и привлекут международные рекрутинговые компании",
+    "news_url": "https://www.gazeta.uz/ru/2026/12/31/migration-centers/"
   }
 ]
