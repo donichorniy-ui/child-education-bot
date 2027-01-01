@@ -1896,5 +1896,18 @@
     "image_url": "https://image.pollinations.ai/prompt/Parent%20and%20child%20reviewing%20weekly%20homework%20progress%20chart%20at%20home?width=1024&height=1024&nologo=true",
     "news_title": "В Узбекистане создадут миграционные центры и привлекут международные рекрутинговые компании",
     "news_url": "https://www.gazeta.uz/ru/2026/12/31/migration-centers/"
+  },
+  {
+    "id": 1798840750,
+    "created_at": "2027-01-01T21:59:10.065323+00:00",
+    "topic_id": "reading",
+    "topic_title": "Как привить любовь к чтению, если ребёнок не хочет",
+    "text_ru": "Muammo: Ребенок читает, но не видит практического применения знаний. → Tushuntirish: Исследования показывают, что связь чтения с реальными проектами повышает мотивацию и удержание информации (National Literacy Trust, 2020). Когда дети используют книги для создания проектов, они лучше усваивают материал. → Yechim: Предлагайте ребенку выполнить небольшие проекты или презентации, основанные на прочитанном, и отмечайте результаты. → #KitobHayotda",
+    "text_uz": "Muammo: Bola kitob o'qiganda bilimlarni amalda qo'llashni ko'rmaydi. → Tushuntirish: Tadqiqotlar shuni ko'rsatadiki, o'qilgan materialni real loyihalar bilan bog'lash motivatsiyani va ma'lumotni eslab qolishni oshiradi (National Literacy Trust, 2020). Bolalar kitob asosida loyiha yoki taqdimot yaratganda, materialni yaxshiroq o'zlashtiradi. → Yechim: Bolaga o'qigan kitobiga asoslangan kichik loyiha yoki taqdimot qilishni taklif qiling va natijalarini taqdirlang. → #KitobHayotda",
+    "hashtag": "#KitobHayotda",
+    "new_stage": "Этап 9: Применение прочитанного в реальной жизни через проектную деятельность",
+    "image_url": "https://image.pollinations.ai/prompt/child%20reading%20book%20and%20creating%20a%20colorful%20project%20collage%2C%20cozy%20room%2C%20bright%20colors?width=1024&height=1024&nologo=true",
+    "news_title": "Нулевые пошлины на импорт 36 видов продуктов и других товаров в Узбекистан сохранятся до 2028 года",
+    "news_url": "https://www.spot.uz/ru/2027/01/01/consumer-goods-import/"
   }
 ]
