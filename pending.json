@@ -1909,5 +1909,18 @@
     "image_url": "https://image.pollinations.ai/prompt/child%20reading%20book%20and%20creating%20a%20colorful%20project%20collage%2C%20cozy%20room%2C%20bright%20colors?width=1024&height=1024&nologo=true",
     "news_title": "Нулевые пошлины на импорт 36 видов продуктов и других товаров в Узбекистан сохранятся до 2028 года",
     "news_url": "https://www.spot.uz/ru/2027/01/01/consumer-goods-import/"
+  },
+  {
+    "id": 1798866397,
+    "created_at": "2027-01-02T05:06:37.098144+00:00",
+    "topic_id": "food",
+    "topic_title": "Ребёнок мало ест: когда это проблема, а когда нет",
+    "text_ru": "Muammo: Ребёнок часто отказывается от еды, что может быть связано с дисбалансом кишечной микробиоты. → Tushuntirish: Исследования 2021 года показывают, что состав микробиоты влияет на выработку гормонов голода, таких как грелин и лептин. Дети с низким разнообразием бактерий часто имеют сниженый аппетит и более частые пищевые отказы. → Yechim: Включайте в рацион пробиотические продукты (йогурт, кефир) и пребиотики (овощи, цельные злаки) и при необходимости обратитесь к детскому гастроэнтерологу. → Хэштег: #GutHealthUz",
+    "text_uz": "Muammo: Bola ko'p ovqatni rad etadi, bu ichak mikrobiyotasi disbalansi bilan bog'liq bo'lishi mumkin. → Tushuntirish: 2021-yil tadqiqotlari ko'rsatadiki, mikrobiyotaning tarkibi grelin va leptin kabi ochlik gormonlariga ta'sir qiladi. Kam turli bakteriyalarga ega bolalarda ishtaha pasayishi va ovqat rad etish ko'proq kuzatiladi. → Yechim: Yogurt, kefir kabi probiyotik mahsulotlar, sabzavotlar, butun donalar kabi prebiotiklarni ratsionga qo'shish va zarur bo'lsa pediatr-gastroenterologga murojaat qilish. → Хэштег: #GutHealthUz",
+    "hashtag": "#GutHealthUz",
+    "new_stage": "Этап 9: Оценка влияния микробиоты кишечника и пробиотиков на аппетит и пищевые предпочтения",
+    "image_url": "https://image.pollinations.ai/prompt/child%20eating%20yogurt%20with%20colorful%20fruits%20in%20bright%20kitchen%2C%20happy%20atmosphere?width=1024&height=1024&nologo=true",
+    "news_title": "Незаконный оборот криптоактивов на сумму более 1,4 млрд сумов выявлен в Хорезмской области",
+    "news_url": "https://www.gazeta.uz/ru/2026/12/30/crypto/"
   }
 ]
